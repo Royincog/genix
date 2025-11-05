@@ -1,0 +1,27 @@
+/* Genix clone specific styles */
+:root{ --genix-red:#d71f2a; }
+.hero { position: relative; padding: 80px 24px; min-height: 420px; color: #fff; }
+.hero picture{ position:absolute; inset:0; z-index:-1; }
+.hero .text-box-container{ max-width:900px; margin: 80px auto; text-align:center; }
+.h1-heading{ font-family: roboto-condensed, roboto-condensed-fallback, sans-serif; font-size: var(--heading-font-size-xxl); margin:0; }
+.homepage-hero .paragraph{ color: rgba(255,255,255,0.9); }
+.about-images img{ width:32%; margin-right:2%; object-fit:cover; }
+.slider { display:flex; align-items:center; gap:12px; }
+.slider-track { display:flex; width:100%; overflow:hidden; }
+.slide{ min-width:100%; flex:0 0 100%; opacity:0; transform:translateX(20px); transition:all .5s ease; }
+.slide.active{ opacity:1; transform:none; }
+.slide img{ width:100%; height:320px; object-fit:cover; display:block; }
+.background-color-red{ background-color:var(--genix-red); color:white; }
+.red-information-card{ color:#fff; }
+.accordion-card{ padding:24px; }
+.accordion-toggle{ margin-top:12px; }
+.accordion-content{ display:none; margin-top:12px; }
+.marquee{ overflow:hidden; }
+.marquee-track{ display:flex; gap:48px; animation:marquee 20s linear infinite; align-items:center; }
+.marquee-track img{ height:48px; opacity:0.85; }
+@keyframes marquee{ from{ transform:translateX(0);} to{ transform:translateX(-50%);} }
+.homepage-lab { padding:60px 24px; background-image:url('https://cdn.prod.website-files.com/645d62996cbc9cc1745a19ea/6460f86dee128df089b5111f_Medical%20Research%20Image%2006.webp'); background-size:cover; background-position:center; color:white; }
+.contact-grid{ display:grid; gap:24px; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); }
+.contact-card{ padding:20px; border:1px solid #e6e6e6; text-align:center; }
+footer .footer{ padding:32px 24px; background:var(--light-color); display:flex; gap:24px; align-items:center; }
+@media (width >= 900px){ .hero{ padding:120px 32px; } .h1-heading{ font-size:var(--heading-font-size-xxl); } .about-images img{ width:32%; } }
