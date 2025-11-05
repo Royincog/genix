@@ -5,8 +5,13 @@
 
 .hero {
   position: relative;
-  padding: 40px 24px;
-  min-height: 300px;
+  padding: 80px 24px;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--background-color);
+  text-align: center;
 }
 
 .hero h1 {
@@ -14,6 +19,9 @@
   margin-left: auto;
   margin-right: auto;
   color: var(--background-color);
+  font-size: var(--heading-font-size-xxl);
+  line-height: 1.05;
+  text-shadow: 0 6px 18px rgba(0,0,0,0.45);
 }
 
 .hero picture {
@@ -32,6 +40,9 @@
 
 @media (width >= 900px) {
   .hero {
-    padding: 40px 32px;
+    padding: 120px 32px;
+  }
+  .hero h1 {
+    font-size: var(--heading-font-size-xxl);
   }
 }
